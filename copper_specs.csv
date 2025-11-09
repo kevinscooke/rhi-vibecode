@@ -1,0 +1,59 @@
+brand,product_name,insulation,part_number,gauge,conductor_count
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF39002,0.5 mm² / AWG 21,3
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF39003,0.5 mm² / AWG 21,4
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF39004,0.5 mm² / AWG 21,5
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF39005,0.5 mm² / AWG 21,7
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF39006,0.5 mm² / AWG 21,12
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF390L1,0.5 mm² / AWG 21,18
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,330TKFF390L2,0.5 mm² / AWG 21,25
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39001,1.0 mm²,2
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39002,1.0 mm²,3
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39003,1.0 mm²,4
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39004,1.0 mm²,5
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39005,1.0 mm²,7
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF39006,1.0 mm²,12
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF390L1,1.0 mm²,18
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,340TKFF390L2,1.0 mm²,25
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF39002,1.5 mm² / AWG 16,3
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF39003,1.5 mm² / AWG 16,4
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF39004,1.5 mm² / AWG 16,5
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF39005,1.5 mm² / AWG 16,7
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF39006,1.5 mm² / AWG 16,12
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF390L1,1.5 mm² / AWG 16,18
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,345TKFF390L2,1.5 mm² / AWG 16,25
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,355TKFF39002,2.5 mm² / AWG 14,3
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,355TKFF39003,2.5 mm² / AWG 14,4
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,355TKFF39004,2.5 mm² / AWG 14,5
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,355TKFF39005,2.5 mm² / AWG 14,7
+Tecnikabel,TKFF390 High Flex Control Unshielded,Polyolefin,365TKFF39003,4 mm² / AWG 12,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-02,AWG 20,2
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-03,AWG 20,3
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-04,AWG 20,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-05,AWG 20,5
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-07,AWG 20,7
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-12,AWG 20,12
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-18,AWG 20,18
+igus,Chainflex CF130US,PVC/Nylon,CF130US-05-25,AWG 20,25
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-04,AWG 18,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-05,AWG 18,5
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-07,AWG 18,7
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-12,AWG 18,12
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-18,AWG 18,18
+igus,Chainflex CF130US,PVC/Nylon,CF130US-07-25,AWG 18,25
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-03,AWG 16,3
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-04,AWG 16,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-05,AWG 16,5
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-07,AWG 16,7
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-10,AWG 16,10
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-12,AWG 16,12
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-18,AWG 16,18
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-22,AWG 16,22
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-25,AWG 16,25
+igus,Chainflex CF130US,PVC/Nylon,CF130US-15-33,AWG 16,33
+igus,Chainflex CF130US,PVC/Nylon,CF130US-25-04,AWG 14,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-25-07,AWG 14,7
+igus,Chainflex CF130US,PVC/Nylon,CF130US-25-10,AWG 14,10
+igus,Chainflex CF130US,PVC/Nylon,CF130US-25-12,AWG 14,12
+igus,Chainflex CF130US,PVC/Nylon,CF130US-40-04,AWG 12,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-60-04,AWG 10,4
+igus,Chainflex CF130US,PVC/Nylon,CF130US-60-05,AWG 10,5

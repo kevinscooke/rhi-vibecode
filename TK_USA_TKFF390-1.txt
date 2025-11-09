@@ -1,0 +1,58 @@
+Continuous Flexing Cables for Motion Control Es
+
+Control Cables Unshielded
+
+TKFF390 unshielded multi conductor control cable is used in control, monitoring, and
+instrumentation applications. These cables are suitable for trailing applications in drag
+chain including machine tools, CNC equipment, material handling, packaging machinery,
+aerial lifts, boom extensions, and many more
+
+The layered multi-conductor design is optimized to achieve small cable diameters for
+confined spaces and permits small bending radii. The extra robust Polyurethane jacket is
+designed to withstand harsh industrial environments and is resistant to washdown. The
+cable is halogen free.
+
+cWhs NFPA C E Ms Rous EC@LAB cA
+
+Technical data
+
+Conducto Bare copper IEC 60228 class 6 Jacket: Polyurethane TV
+Insulation: Polyolefin Bending radius: 5x OD static, 7.5 OD Dynamic
+Identification: Black & numbered + VE/GN ‘Temperature range: -40 °C to +90°C
+Shield: None Jacket Color: Cray
+Conductor oD . Weight
+Go configuration Imm] wD Dynamic [mm] Ikg/lem]
+0.5mm2 AWM 21209 UL 90°C 300V - CSA AWM I/II A/B 90°C 300V
+330TKFF39002 3G0.5/3C AWG21 54 0.213 40.5 512
+330TKFF39003 __460.5/4C AWG21 53 0.232 44.3 618
+330TKFF39004 560.5/5C AWG21 61 0.240 45.8 72.6
+330TKFF39005 760.5/7C AWG21 75 0.295 56.3 93.4
+330TKFF39006 12G0.5/12C AWG21 88 0.346 66 147
+330TKFF390L1 1860.5/18C AWG21 10 0.394 7S 184
+330TKFF390L2 25G0.5/25C AWG21 12 0.472 30 245
+7.Omm2 AWM 21209 UL 90°C 300V - CSA AWM I/II A/B 90°C 300V
+saorkersgoo1 20/20 AWE 5.6 0.220 42 484
+340TKFF39002 3C01.0/3C AWG18 61 0.240 45.8 74S
+340TKFF39003 401.0/4C AWG18 6S 0.256 48.8 85.8
+340TKFF39004 SG1.0/SC AWG18 7.0 0.276 52.5 98.3
+340TKFF39005 761.0/7C AWG18. 8.3 0.327 62.3 130
+B40TKFF39006 _12GL0/12C AWGIS 10.8 0.425 Al 186;
+340TKFF390L1 1861.0/18C AWG18. N68 0.457 87 265
+340TKFF390L2 2561.0/25C AWC18 14.5 0.571 108.8 402
+1.5 mm2 / AWG16 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+34STKFF39002 361.5/3C AWGI6 77 0.303 57.8 85
+345TKFF39003 __4C1.5/4C AWGI6 82 0.323 61s 04
+34STKFF39004 __5G1.5/5C AWGIB 89 0.350 66.8 124
+345TKFF39005 701.5/7C AWC18 n 0.433 82.5 162
+345TKFF39006 1201.5/12C AWG18 13, 0.512 975 267
+34STKFF390L1 1861,5/18C AWGI8 15.2 0.598 n4 326
+B4STAFF390L2 __2561.5/25C AWGIB. 13.2 0.756 144 450
+2.5 mm2 / AWG14 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+355 TKFF39002 302.5/3C AWG14 9.2 0.362 69 7
+35STKFF39003 402.5/4C AWGI4 10 0.394 7S 145
+355TKFF39004 5G2.5/SC AWG14 n 0.433 82.5 Ws
+35STKFF39005 7G2.5/7C AWG14 13.5 0.531 101.3 231
+4mm2 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+365TKFF39003 464 / 4C AWCI2 NB 0.465 88.5 24
+
+www.tecnikabel.us Tos +1 (828) 845-4180

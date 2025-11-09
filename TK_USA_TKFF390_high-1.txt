@@ -1,0 +1,54 @@
+Continuous Flexing Cables for Motion Control Ee
+Control Cables Unshielded
+TKFF390 unshielded multi conductor control cable is used in control, monitoring, and
+instrumentation applications. These cables are suitable for trailing applications in drag
+chain including machine tools, CNC equipment, material handling, packaging machinery,
+aerial lifts, boom extensions, and many more.
+The layered multi-conductor design is optimized to achieve small cable diameters for
+confined spaces and permits small bending radii. The extra robust Polyurethane jacket is
+designed to withstand harsh industrial environments and is resistant to washdown. The
+cable is halogen free.
+TAL hi C E EC@LAB a
+C US Nrea RoHS CA
+Technical data
+Conductor: bare copper IEC 60228 class 6 Jacket: Polyurethane 11Y
+Insulation: Polyolefin Bending radius: 5x OD static, 75 OD Dynamic
+Identification: Black & numbered + YE/GN Temperature range: -40 °C to +90 °C
+Shield: None Jacket Color: Gray
+Parti Conductor oD op" Min radiss Weight
+configuration [mm] Dynamic [mm] [kg/km]
+0.5mm2 AWM 21209 UL 90°C 300V - CSA AWM I/II A/B 90°C 300V
+330TKFF39002 3G0.5/3C AWG21 54 0.213 40.5 51.2
+330TKFF39003 460.5/4C AWG21 5.9 0.232 44.3 61.8
+330TKFF39004 5G0.5/5C AWG21 6.1 0.240 45.8 72.6
+330TKFF39005 7G0.5/7C AWG21 75 0.295 56.3 93.4
+330TKFF39006 12G0.5/12C AWG21 8.8 0.346 66 147
+330TKFF390L1 18G0.5/18C AWG21 10 0.394 75 184
+330TKFF390L2 25G0.5/25C AWG21 12 0.472 90 245
+1.0mm2 AWM 21209 UL 90°C 300V - CSA AWM I/II A/B 90°C 300V
+2x1.0/2C AWG18
+340TKFF39001 “no ground 5.6 0.220 42 48.4
+340TKFF39002 3G1.0/3C AWG18 6.1 0.240 45.8 74.9
+340TKFF39003 4G1.0/4C AWG18 6.5 0.256 48.8 85.8
+340TKFF39004 5G1.0/5C AWG18 7.0 0.276 52.5 98.3
+340TKFF39005 761.0/7C AWG18 8.3 0.327 62.3 130
+340TKFF39006 12G1.0/12C AWG18 10.8 0.425 81 186
+340TKFF3901L1 18G1.0/18C AWG18 11.6 0.457 87 265
+340TKFF390L2 25G1.0/25C AWG18 14.5 0.571 108.8 402
+1.5 mmz2 / AWG16 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+345TKFF39002 3G1.5/3C AWG16 77 0.303 57.8 85
+345TKFF39003 4G1.5/4C AWGI16 8.2 0.323 61.5 104
+345TKFF39004 5G1.5/5C AWG18 8.9 0.350 66.8 124
+345TKFF39005 761.5/7C AWG18 11 0.433 82.5 162
+345TKFF39006 12G1.5/12C AWG18 13 0.512 97.5 267
+345TKFF390L1 18G1.5/18C AWG18 15.2 0.598 114 326
+345TKFF390L2 25G1.5/25C AWG18 19.2 0.756 144 450
+2.5 mm2 / AWG14 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+355TKFF39002 3G2.5/3C AWG14 9.2 0.362 69 117
+355TKFF39003 4G2.5/4C AWG14 10 0.394 75 145
+355TKFF39004 5G2.5/5C AWG14 1 0.433 82.5 175
+355TKFF39005 762.5/7C AWG14 13.5 0.531 101.3 231
+4 mm2 AWM 21209 UL 90°C 1000V - CSA AWM I/II A/B 90°C 1000V
+365TKFF39003 404 / 4C AWGI12 11.8 0.465 88.5 214
+; |
+www.tecnikabel.us Ts +1 (828) 845-4180

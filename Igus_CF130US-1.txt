@@ -1,0 +1,75 @@
+PVC Control Cable
+
+Chainflex® CF130US
+PVC Energy Chain® cable, oil-resistant, flame-retardant
+UL Tray cable for exposed run (TC-ER)
+
+Price Index
+
+Description
+
+In general these cables will offer continuous-flex performance in specific “Tray Cable” and “Machine Tool Wire”
+NEC compliant installations. The CF130US line is designed for use in 600V control and power applications. The
+oil-resistant jacket also passes the stringent 70,000 BTU UL and CSA Vertical Flame Tests. Not recommended
+for long travel / gliding applications
+
+Conductor
+Fine wire stranded
+conductor
+
+Construction
+
+Conductors: Finely stranded bundled bare copper wires. Designed in accordance with ASTM B174-95,
+Conductor insulation: Mechanically high-quality, PVC/Nylon
+
+Conductor twisting: Conductors concentrically layered with short pitch.
+
+Conductor colors: **Black with white numbers, one green-yellow.
+
+Outer jacket: Oil-resistant UV-resistant PVC, low-adhesion blend, adapted to the requirements of the Energy
+Chain®. Silicon-free in compliance with PV 3.10.7 - status 1992. Color: Grey (RAL 7001)
+
+Core
+Cabled in layers
+around strength
+core
+
+Technical Data
+
+Minimum bending radius, moving: 8 x outer cable diameter
+
+Minimum bending radius, fixed: 5 x outer cable diameter
+
+Permissible temperature, moving: +23°F to +176°F (-5°C to +80°C)
+
+Permissible temperature, fixed: -4°F to +194°F (-20°C to +90°C)
+
+UV Resistance: Medium
+
+Voltage: 600 V
+
+Test Voltags 3300V
+
+UL Listings: For installation in accordance with all applicable sections of the National Electric Code.
+
+22 AWG - 10 AWG UL Type MTW (Machine Tool Wire),18 AWG - 10 AWG UL Type TC (Tray Cable) includes ER-
+exposed run
+
+UL AWM: 2587 90°C 600V; CSA AWM: I/II A/B 90°C 600V FT4; CE: In accordance with European Council Di-
+rective 73/23/EEC, RoHS: 2002/95/EC; Please reference the Design Section (Chapter 1) for more information.
+
+Outer jacket
+Gusset-filling
+pressure
+extruded Typical Applications
+
+© for medium load requirements
+
+* suitable for indoor/outdoor applications
+
+* especially for unsupported travel distances and for low-duty gliding applications up to 30 ft (9m)
+* UL Tray cable for exposed run (TC-ER)
+
+*  wood/stone processing, packaging industry, supply system, handling, adjusting equipment, machine tools
+
+No Minimum Order ¢ No Cut Charges on up to 10 cuts of the same part number
